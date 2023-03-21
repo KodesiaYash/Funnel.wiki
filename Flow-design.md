@@ -7,7 +7,8 @@ Funnel is designed to be a plug and play, scalable and accurate rate limiting so
 * The rate limiting functionality should be applicable on multiple hosts as a single entity, simply put be distributed in nature
 * The host group be able to scale out or in independent of the rate limiter
 ## Proposed flow and design
-![image](https://user-images.githubusercontent.com/42939804/226730189-2bb6f795-a688-4b48-a1bd-9c15da070aa4.png)
+![image](https://user-images.githubusercontent.com/42939804/226740110-0355e146-c727-44a2-8804-c52299628356.png)
+
 
 ## Component Design
 ## Questions and notes
